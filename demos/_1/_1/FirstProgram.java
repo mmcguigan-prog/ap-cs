@@ -1,5 +1,11 @@
 package demos._1._1;
 
+/*
+multi-line comment
+I can 
+type anything in here
+*/
+
 // Unit 1, Lesson 1 - Demo A: Your First Java Program
 // In Processing you pressed Play and a window opened.
 // In Java you press Run and text shows up in the TERMINAL at the bottom of VSCode.
@@ -27,7 +33,7 @@ public class FirstProgram {
         // An empty println just prints a blank line
         System.out.println();
 
-        // + glues text together, same as Processing
+        // + concatenates text together, same as Processing
         System.out.println("My favorite number is " + 7);
         System.out.println("2 + 3 = " + (2 + 3));
 
