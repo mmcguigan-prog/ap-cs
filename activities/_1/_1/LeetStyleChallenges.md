@@ -11,16 +11,6 @@ How to read each problem:
 
 ---
 
-## Testing Your Code
-
-Example test in `main`:
-```java
-int[][] grid = {{1, 2, 3}, {4, 5, 6}, {7, 8, 9}};
-printArray(spiralOrder(grid));   // should print [1,2,3,6,9,8,7,4,5]
-```
-
----
-
 ## Spiral Order
 
 **Difficulty: Medium**
