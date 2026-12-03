@@ -49,7 +49,7 @@ public class VariablesAndExpressions {
         System.out.println();
 
         // ================= STRINGS AND + =================
-        // Once Java sees a String, + means "glue", working left to right.
+        // Once Java sees a String, + means concatenate, working left to right.
         System.out.println("Sum: " + 2 + 3);     // Sum: 23
         System.out.println("Sum: " + (2 + 3));   // Sum: 5
         System.out.println(2 + 3 + " is the sum"); // 5 is the sum
