@@ -18,14 +18,12 @@ Write down what each line prints. Then put them all in a file called `Prediction
 | 1 | `System.out.println(17 / 5);` | | |
 | 2 | `System.out.println(17 % 5);` | | |
 | 3 | `System.out.println(17.0 / 5);` | | |
-| 4 | `System.out.println(1 / 2);` | | |
-| 5 | `System.out.println(3 % 7);` | | |
-| 6 | `System.out.println(2 + 3 * 4);` | | |
-| 7 | `System.out.println(10 - 4 - 3);` | | |
-| 8 | `System.out.println(7 / 2 * 2.0);` | | |
-| 9 | `System.out.println(7 / 2.0 * 2);` | | |
-| 10 | `System.out.println("Total: " + 4 + 5);` | | |
-| 11 | `System.out.println(4 + 5 + " total");` | | |
+| 4 | `System.out.println(3 % 7);` | | |
+| 5 | `System.out.println(2 + 3 * 4);` | | |
+| 6 | `System.out.println(7 / 2 * 2.0);` | | |
+| 7 | `System.out.println(7 / 2.0 * 2);` | | |
+| 8 | `System.out.println("Total: " + 4 + 5);` | | |
+| 9 | `System.out.println(4 + 5 + " total");` | | |
 
 **Output puzzle:** Write down *exactly* what this prints, line by line.
 
@@ -46,11 +44,8 @@ Same rule: predict, then run.
 | 1 | `System.out.println((int) 9.99);` | | |
 | 2 | `System.out.println((double) 9 / 2);` | | |
 | 3 | `System.out.println((double) (9 / 2));` | | |
-| 4 | `System.out.println((int) 2.5 + 1.7);` | | |
-| 5 | `System.out.println((int) (2.5 + 1.7));` | | |
-| 6 | `System.out.println((int) (4.6 + 0.5));` | | |
-| 7 | `System.out.println(Integer.MAX_VALUE + 1);` | | |
-| 8 | `System.out.println(0.1 + 0.2);` | | |
+| 4 | `System.out.println(Integer.MAX_VALUE + 1);` | | |
+| 5 | `System.out.println(0.1 + 0.2);` | | |
 
 - Which line shows **overflow**? Which shows **round-off error**?
 - Write a line of code that rounds `double grade = 89.5;` to the nearest whole number.
@@ -103,9 +98,8 @@ public class BuggyGrades {
 ## Level 5: Write It
 
 1. **Time converter.** Given `int totalSeconds = 9876;` print `2 hours, 44 minutes, 36 seconds`. Use `/` and `%`, not typed-in numbers. Test it with other values.
-2. **Make change.** Given `int cents = 87;` print how many quarters, dimes, nickels, and pennies to give back.
-3. **Temperature.** Given `double fahrenheit = 72.5;` calculate Celsius with `(F - 32) * 5 / 9`, then print it rounded to the nearest whole degree.
+2. **Temperature.** Given `double fahrenheit = 72.5;` calculate Celsius with `(F - 32) * 5 / 9`, then print it rounded to the nearest whole degree.
    - What happens if you write it as `5 / 9 * (fahrenheit - 32)` instead? Why?
-4. **Overflow.** Using only `int` values, calculate how many seconds are in 100 years (use 365 days per year). Print the result. Is it right? Explain what happened, then fix it.
+3. **Overflow.** Using only `int` values, calculate how many seconds are in 100 years (use 365 days per year). Print the result. Is it right? Explain what happened, then fix it.
 
 **Challenge: Receipt.** Make variables for three item prices (doubles). Print a receipt with each item, the subtotal, a 6.25% tax, and the total. Prices should show at most 2 decimal places. (Hint: multiply by 100, round, then divide by `100.0`.) Put the store name in quotes using `\"`.

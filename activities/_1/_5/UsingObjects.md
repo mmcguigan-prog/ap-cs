@@ -99,9 +99,7 @@ For each line, write which constructor is called. If it doesn't compile, explain
 | 2 | `BankAccount x = new BankAccount("Zoe", 25);` | |
 | 3 | `BankAccount x = new BankAccount(25.0, "Zoe");` | |
 | 4 | `BankAccount x = new BankAccount();` | |
-| 5 | `Die x = new Die();` | |
-| 6 | `Die x = new Die(12);` | |
-| 7 | `Die x = new Die(6.0);` | |
+| 5 | `Die x = new Die(6.0);` | |
 
 ## Level 2: References (1.12, 1.14)
 
@@ -163,9 +161,8 @@ public static void replace(BankAccount account) {
 
 ## Level 4: Write It With Die (1.13, 1.14)
 
-1. Make two six-sided `Die` objects. Roll them both 100,000 times and print what percent of the rolls were **doubles**. (The math says it should be about 16.7%.)
-2. Which has a higher average: one 20-sided die, or the total of two 10-sided dice? Make the three dice, roll 100,000 times, and print both averages. Can you explain the answer?
-3. Make an array of 5 `Die` objects with 4, 6, 8, 12, and 20 sides. Roll each one and print something like `d12 rolled 7`, using `getSides()` and `getValue()`.
+1. Which has a higher average: one 20-sided die, or the total of two 10-sided dice? Make the three dice, roll 100,000 times, and print both averages. Can you explain the answer?
+2. Make an array of 5 `Die` objects with 4, 6, 8, 12, and 20 sides. Roll each one and print something like `d12 rolled 7`, using `getSides()` and `getValue()`.
 
 ## Level 5: Objects From Java's Library (1.7, 1.14)
 

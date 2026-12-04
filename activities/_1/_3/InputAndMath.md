@@ -30,17 +30,14 @@ An **API** tells you how to use classes someone else wrote. Use the **Math** sec
 
 | # | Code | Your prediction | Actual |
 |---|---|---|---|
-| 1 | `System.out.println(Math.abs(-12));` | | |
-| 2 | `System.out.println(Math.abs(3 - 10.5));` | | |
-| 3 | `System.out.println(Math.pow(2, 5));` | | |
-| 4 | `System.out.println(Math.pow(4, 0.5));` | | |
-| 5 | `System.out.println(Math.sqrt(81));` | | |
-| 6 | `System.out.println((int) Math.sqrt(50));` | | |
-| 7 | `System.out.println(Math.pow(10, -2));` | | |
-| 8 | `System.out.println(Math.sqrt(Math.pow(6, 2) + Math.pow(8, 2)));` | | |
-| 9 | `System.out.println(Math.abs(Integer.MIN_VALUE));` | | |
+| 1 | `System.out.println(Math.abs(3 - 10.5));` | | |
+| 2 | `System.out.println(Math.pow(2, 5));` | | |
+| 3 | `System.out.println(Math.pow(4, 0.5));` | | |
+| 4 | `System.out.println((int) Math.sqrt(50));` | | |
+| 5 | `System.out.println(Math.sqrt(Math.pow(6, 2) + Math.pow(8, 2)));` | | |
+| 6 | `System.out.println(Math.abs(Integer.MIN_VALUE));` | | |
 
-Number 9 is a trick. Once you see the answer, use what you learned about overflow last class to explain it.
+Number 6 is a trick. Once you see the answer, use what you learned about overflow last class to explain it.
 
 **Which of these compile?** For each one that doesn't, explain why.
 ```java
@@ -60,19 +57,16 @@ double d = Math.pow(2);
 | 1 | `Math.random() * 10` | |
 | 2 | `(int) (Math.random() * 10)` | |
 | 3 | `(int) (Math.random() * 10) + 1` | |
-| 4 | `(int) (Math.random() * 5) + 20` | |
-| 5 | `(int) (Math.random() * 11) - 5` | |
-| 6 | `(int) Math.random() * 10` | |
+| 4 | `(int) (Math.random() * 11) - 5` | |
+| 5 | `(int) Math.random() * 10` | |
 
 **Part B:** Write an expression for each:
-1. A die roll: 1 to 6
-2. A percentage: 0 to 100, both included
-3. An int from 50 to 75, both included
-4. A random **even** number from 2 to 20
-5. A double from 1.0 up to (not including) 3.0
-6. A random `true` or `false` (a coin flip)
+1. An int from 50 to 75, both included
+2. A random **even** number from 2 to 20
+3. A double from 1.0 up to (not including) 3.0
+4. A random `true` or `false` (a coin flip)
 
-**Test your range:** Pick your answer to #3. Use a loop to generate 100,000 values, and keep track of the smallest and largest. If they aren't exactly 50 and 75, your formula is off.
+**Test your range:** Pick your answer to #1. Use a loop to generate 100,000 values, and keep track of the smallest and largest. If they aren't exactly 50 and 75, your formula is off.
 
 ## Level 3: Scanner (1.4)
 
@@ -87,17 +81,8 @@ double d = Math.pow(2);
    System.out.println("Hello " + name + ", age " + age);
    ```
    - Explain what went wrong. (Hint: what's left over after you type `16` and press Enter?)
-   - Fix it two different ways.
-3. Run your `Greeting` program and type `sixteen` for your age. What happens? Find the name of the error in the Scanner section of the Quick Reference.
 
 ## Level 4: Write It
 
-1. **Distance.** Read two points (`x1 y1 x2 y2`, as doubles, on one line) and print the distance between them: the square root of (x2 - x1)² + (y2 - y1)². Test: `1 2 4 6` should give `5.0`.
-2. **Compound interest.** Read a starting amount, a yearly interest rate as a percent, and a number of years. Money that is compounded monthly grows to:
-   ```
-   amount = principal * (1 + rate / 12) ^ (12 * years)
-   ```
-   where `rate` is a decimal (5% is 0.05). Print the result rounded to the nearest cent. Test: `1000 5 10` should give `$1647.01`.
-3. **Dice.** Roll two dice 5 times. Print each roll and the total, like `3 + 5 = 8`.
-4. **Guessing game.** Pick a random number from 1 to 100. Let the user guess until they get it, printing `Higher` or `Lower` after each wrong guess. At the end, print how many guesses it took.
-   - A smart player should never need more than 7 guesses. Why 7? (Hint: each guess cuts the possibilities in half.)
+1. **Guessing game.** Pick a random number from 1 to 100. Let the user guess until they get it, printing `Higher` or `Lower` after each wrong guess. At the end, print how many guesses it took.
+   - A smart player should never need more than 7 guesses. Why 7? 

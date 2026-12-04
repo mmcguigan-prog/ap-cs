@@ -1,6 +1,6 @@
 # LeetCode-Style Challenges
 
-**Unit 1, Lesson 3** | Uses: `Math.sqrt`, `Math.pow`, `Math.abs`, `Math.random`, casting, loops
+**Unit 1, Lesson 3** | Uses: `Math.sqrt`, `Math.random`, casting, loops
 
 These problems are written like the ones on LeetCode. Each one gives you a **method signature** and asks you to write the body, which is also how the AP exam's free-response questions work.
 
@@ -68,58 +68,7 @@ Output: false
 
 ---
 
-## 2. Power
-
-**Difficulty: Medium**
-
-Write your own version of `Math.pow` for whole-number exponents. Return `x` raised to the power `n`. **Don't use `Math.pow`.**
-
-```java
-public static double myPow(double x, int n)
-```
-
-**Example 1:**
-```
-Input:  x = 2.0, n = 10
-Output: 1024.0
-```
-
-**Example 2:**
-```
-Input:  x = 2.1, n = 3
-Output: 9.261000000000001
-Explanation: The true answer is 9.261. The extra digits are round-off error, and Math.pow gives the same thing.
-```
-
-**Example 3:**
-```
-Input:  x = 2.0, n = -2
-Output: 0.25
-Explanation: 2 to the -2 is 1 / (2 * 2).
-```
-
-**Example 4:**
-```
-Input:  x = 0.5, n = 0
-Output: 1.0
-```
-
-**Example 5:**
-```
-Input:  x = -3.0, n = 3
-Output: -27.0
-```
-
-**Constraints:**
-- `-100.0 < x < 100.0`, and `x` is not `0.0` when `n` is negative
-- `-1000 <= n <= 1000`
-- Answers within `0.00001` of `Math.pow(x, n)` count as correct.
-
-**Follow-up:** Make it work for `n` up to `Integer.MAX_VALUE` in less than a second. Multiplying `x` two billion times is too slow. Use this idea: `x` to the 10th is (`x` squared) to the 5th. How many steps does that take? Then try `n = Integer.MIN_VALUE`. What goes wrong when you take `Math.abs` of it?
-
----
-
-## 3. Rand10 from Rand7
+## 2. Rand10 from Rand7
 
 **Difficulty: Medium**
 

@@ -60,5 +60,7 @@ public class MathAndAPIs {
         // Common bug: the cast happens BEFORE the multiply, so this is always 0
         int alwaysZero = (int) Math.random() * 6;
         System.out.println("Buggy roll: " + alwaysZero);
+
+        System.out.println(Math.abs(Integer.MAX_VALUE));
     }
 }

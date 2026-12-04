@@ -24,28 +24,25 @@ Use the String section of the Java Quick Reference.
 
 | # | Code | Your prediction | Actual |
 |---|---|---|---|
-| 1 | `s.length()` | | |
-| 2 | `s.substring(3)` | | |
-| 3 | `s.substring(2, 5)` | | |
-| 4 | `s.indexOf("WICH")` | | |
-| 5 | `s.indexOf("wich")` | | |
-| 6 | `s.substring(7, 8)` | | |
-| 7 | `s.substring(8)` | | |
-| 8 | `s.substring(4, 4)` | | |
-| 9 | `s.substring(1, s.length() - 1)` | | |
-| 10 | `s.indexOf("S")` | | |
+| 1 | `s.substring(3)` | | |
+| 2 | `s.substring(2, 5)` | | |
+| 3 | `s.indexOf("WICH")` | | |
+| 4 | `s.indexOf("wich")` | | |
+| 5 | `s.substring(7, 8)` | | |
+| 6 | `s.substring(8)` | | |
+| 7 | `s.substring(4, 4)` | | |
+| 8 | `s.substring(1, s.length() - 1)` | | |
 
 **Positive, negative, or zero?** (The AP exam only asks about the sign, not the exact number.)
 
 | # | Code | Sign |
 |---|---|---|
 | 1 | `"apple".compareTo("banana")` | |
-| 2 | `"banana".compareTo("apple")` | |
-| 3 | `"car".compareTo("cart")` | |
-| 4 | `"Zebra".compareTo("apple")` | |
-| 5 | `"10".compareTo("9")` | |
+| 2 | `"car".compareTo("cart")` | |
+| 3 | `"Zebra".compareTo("apple")` | |
+| 4 | `"10".compareTo("9")` | |
 
-Numbers 4 and 5 surprise most people. Explain why each one comes out the way it does.
+Numbers 3 and 4 surprise most people. Explain why each one comes out the way it does.
 
 **Immutability:** predict both lines.
 ```java
@@ -94,8 +91,6 @@ Write each as a `static` method and test it from `main`. Use only the methods on
 | `String reverse(String str)` | `reverse("stressed")` | `"desserts"` |
 | `int countOccurrences(String str, String target)` | `countOccurrences("mississippi", "ss")` | `2` |
 | | `countOccurrences("aaaa", "aa")` | `3` (overlapping matches count) |
-| `String replaceSpaces(String str)` | `replaceSpaces("AP CS A rocks")` | `"AP_CS_A_rocks"` |
-| `String username(String email)` | `username("ada.lovelace@school.org")` | `"ada.lovelace"` |
 | `boolean isPalindrome(String str)` | `isPalindrome("racecar")` | `true` |
 
 `isPalindrome` can be one line if you use another method you already wrote.

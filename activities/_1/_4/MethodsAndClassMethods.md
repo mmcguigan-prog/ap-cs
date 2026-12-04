@@ -93,15 +93,12 @@ What does each call print?
 
 | # | Call | Prints |
 |---|---|---|
-| 1 | `show(5);` | |
-| 2 | `show(5.0);` | |
-| 3 | `show(2, 3.0);` | |
-| 4 | `show(2.0, 3);` | |
-| 5 | `show(7 / 2);` | |
-| 6 | `show(7 / 2.0);` | |
-| 7 | `show(2, 3);` | |
+| 1 | `show(7 / 2);` | |
+| 2 | `show(7 / 2.0);` | |
+| 3 | `show(2.0, 3);` | |
+| 4 | `show(2, 3);` | |
 
-Number 7 is a trick. Try it. Read the error message and explain what Java is complaining about.
+Number 4 is a trick. Try it. Read the error message and explain what Java is complaining about.
 
 ## Level 4: Write a Class of Static Methods (1.8, 1.10)
 
@@ -135,10 +132,10 @@ In a few classes you'll write a console game with a partner. Start a toolbox now
 
 ```java
 public static int randomInt(int min, int max)          // min to max, both included
-public static double randomDouble(double min, double max)  // min up to (not including) max
-public static boolean coinFlip()                      // true about half the time
 public static boolean chance(double chance)           // true with that probability, like chance(0.25)
+public static boolean coinFlip()                      // true about half the time
 ```
 
+- `coinFlip` should be **one line** that calls `chance`.
 - Test `randomInt(-3, 3)` with 100,000 calls. The smallest and largest results should be exactly `-3` and `3`.
-- Rewrite last class's dice program so it uses `Rand.randomInt(1, 6)`. Why is that easier to read than the formula?
+- Rewrite last class's guessing game so it uses `Rand.randomInt(1, 100)`. Why is that easier to read than the formula?
