@@ -62,7 +62,6 @@ Output: false
 **Constraints:**
 - `1 <= num <= Integer.MAX_VALUE`
 
-**Hint:** `Math.sqrt` returns a double, and doubles can have round-off error. Instead of checking whether the square root "looks like" a whole number, cast it to an int and check your answer with ints.
 
 **Follow-up:** Solve it **without** `Math.sqrt`. Guessing every number from 1 upward is too slow for Example 4. Instead, keep a low and high guess and check the middle, cutting the range in half each time (like the guessing game). Watch out: `mid * mid` can overflow an int. How can you compare `mid * mid` with `num` without multiplying?
 
