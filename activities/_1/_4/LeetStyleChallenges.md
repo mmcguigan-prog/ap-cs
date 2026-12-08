@@ -2,21 +2,6 @@
 
 **Unit 1, Lesson 4** | Uses: overloading, `static` methods calling each other, `/` and `%`
 
-This problem is written like the ones on LeetCode. It gives you **method signatures** and asks you to write the bodies, which is also how the AP exam's free-response questions work. Today's problem has **two overloaded methods**, and one should call the other. Having one method do its job by calling another is a big part of the AP free-response questions.
-
-How to read each problem:
-- **Examples** show an input and the exact output your method should return.
-- **Constraints** tell you what inputs you'll get. You don't need to handle anything outside them, but you do need to handle everything inside them.
-- **Follow-up** is an optional harder version.
-
-There's no auto-grader. Put your methods in a class and call every example from `main`:
-
-```java
-System.out.println(convert(100));   // should print 202
-```
-
----
-
 ## 1. Change of Base
 
 **Difficulty: Medium**
@@ -73,7 +58,6 @@ Output: "-11111111"
 - `2 <= base <= 10`
 
 **Hints:**
-- `num % base` gives the last digit in the new base, and `num / base` removes it. You get the digits **backward**, so build the String by putting each new digit in **front**: `digits = digit + digits;`
+- `num % base` gives the last digit in the new base, and `num / base` removes it. You can use a String to put the new digits together.
 - What does `%` do with a negative number? Try `-7 % 7` and `-8 % 7`.
 
-**Follow-up:** Support bases up to 16, where the digits 10 through 15 are written `A` through `F`. `convert(255, 16)` should give `"FF"`, and `convert(-48879, 16)` should give `"-BEEF"`. Write a helper method that turns one digit into its symbol.

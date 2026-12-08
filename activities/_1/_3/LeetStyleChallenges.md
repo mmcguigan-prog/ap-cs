@@ -65,38 +65,3 @@ Output: false
 
 **Follow-up:** Solve it **without** `Math.sqrt`. Guessing every number from 1 upward is too slow for Example 4. Instead, keep a low and high guess and check the middle, cutting the range in half each time (like the guessing game). Watch out: `mid * mid` can overflow an int. How can you compare `mid * mid` with `num` without multiplying?
 
----
-
-## 2. Rand10 from Rand7
-
-**Difficulty: Medium**
-
-You're given a method `rand7()` that returns a random int from 1 to 7, each equally likely. Copy it into your class:
-
-```java
-public static int rand7() {
-    return (int) (Math.random() * 7) + 1;
-}
-```
-
-Write `rand10()`, which returns a random int from 1 to 10, **each equally likely**. The only source of randomness you may use is `rand7()`. **Don't call `Math.random()` in `rand10`.**
-
-```java
-public static int rand10()
-```
-
-**Example:**
-```
-Call rand10() 100,000 times and count how often each value comes up.
-Output: Each of 1 through 10 should appear about 10,000 times (within a few hundred).
-```
-
-**Constraints:**
-- Every value from 1 to 10 must be equally likely.
-- Your method may call `rand7()` as many times as it needs.
-
-**Test it:** Make an `int[] counts = new int[11];`, call `rand10()` 100,000 times, and do `counts[rand10()]++` each time. Print the counts for 1 through 10.
-
-**Hints:**
-- Rolling `rand7()` twice gives 7 × 7 = 49 equally likely **pairs**. Can you turn each pair into a number from 1 to 49? What could you do with the pairs that don't split evenly into 10 groups?
-
