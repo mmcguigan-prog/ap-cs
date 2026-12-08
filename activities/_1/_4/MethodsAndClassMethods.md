@@ -6,26 +6,6 @@
 
 ---
 
-## Warm-Up: Parts of a Method (1.9)
-
-```java
-public static double average(int a, int b, double weight)
-```
-
-1. What is the **return type**? The **name**? The **parameter list**?
-2. Write the method's **signature**. (Remember: the signature is the name plus the parameter types, in order.)
-3. Is `weight` a **parameter** or an **argument**? In the call `average(80, 90, 0.5)`, what is `80`?
-
-**Which of these compile?** For each one that doesn't, explain why.
-
-| # | Code | Compiles? | Why or why not |
-|---|---|---|---|
-| 1 | `double r = average(1, 2, 0.5);` | | |
-| 2 | `double r = average(1, 2, 3);` | | |
-| 3 | `double r = average(1.0, 2, 0.5);` | | |
-| 4 | `double r = average(1, 2);` | | |
-| 5 | `int r = average(4, 5, 1.0);` | | |
-| 6 | `String s = "Avg: " + average(4, 5, 1.0);` | | |
 
 ## Level 1: Flow of Control (1.9)
 
@@ -76,7 +56,6 @@ public static int changeAndReturn(int x) {
 }
 ```
 
-- There are two different variables named `x` in `main` and `change`. How does that explain the second line of output?
 
 ## Level 3: Overloading (1.9)
 
