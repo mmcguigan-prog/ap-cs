@@ -98,7 +98,5 @@ Output: Each of 1 through 10 should appear about 10,000 times (within a few hund
 **Test it:** Make an `int[] counts = new int[11];`, call `rand10()` 100,000 times, and do `counts[rand10()]++` each time. Print the counts for 1 through 10.
 
 **Hints:**
-- Try `(rand7() + rand7()) % 10 + 1` first and test it. Are all ten values equally likely? (They aren't. Why does adding two dice make some totals more common than others?)
 - Rolling `rand7()` twice gives 7 × 7 = 49 equally likely **pairs**. Can you turn each pair into a number from 1 to 49? What could you do with the pairs that don't split evenly into 10 groups?
 
-**Follow-up:** On average, how many times does your `rand10()` call `rand7()`? Can you use the leftover results instead of throwing them away?
