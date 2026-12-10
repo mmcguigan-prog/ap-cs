@@ -81,7 +81,7 @@ Number 4 is a trick. Try it. Read the error message and explain what Java is com
 
 ## Level 4: Write a Class of Static Methods (1.8, 1.10)
 
-Make a new file called `Conversions.java` with a class `Conversions`. It should hold only `static` methods, like `Math`. 
+Make a new file called `Conversions.java` with a class `Conversions`. It should hold only `static` methods, like `Math`.  
 
 1. `public static double toCelsius(double f)`: converts Fahrenheit to Celsius.
 2. `public static String toClock(int totalSeconds)`: returns the time as `h:mm:ss`. Minutes and seconds always use two digits.
