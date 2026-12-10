@@ -81,7 +81,7 @@ Number 4 is a trick. Try it. Read the error message and explain what Java is com
 
 ## Level 4: Write a Class of Static Methods (1.8, 1.10)
 
-Make a new file called `Conversions.java` with a class `Conversions`. It should hold only `static` methods, like `Math`. Write a **Javadoc comment** (`/** ... */`) above each method with a **precondition** and **postcondition**.
+Make a new file called `Conversions.java` with a class `Conversions`. It should hold only `static` methods, like `Math`. 
 
 1. `public static double toCelsius(double f)`: converts Fahrenheit to Celsius.
 2. `public static String toClock(int totalSeconds)`: returns the time as `h:mm:ss`. Minutes and seconds always use two digits.
@@ -105,9 +105,9 @@ Then, in a **different** class with a `main` method, test every method by callin
 
 **Break the precondition:** Call `Conversions.toClock(-5)`. What prints? Whose fault is the weird answer: the method's or the caller's?
 
-## Level 5: Build a Toolbox for the Console Game (1.10)
+## Level 5: Build a Toolbox for a Console Game (1.10)
 
-In a few classes you'll write a console game with a partner. Start a toolbox now. Make a class `Rand` with these static methods (with Javadoc comments):
+Make a class `Rand` with these static methods:
 
 ```java
 public static int randomInt(int min, int max)          // min to max, both included
