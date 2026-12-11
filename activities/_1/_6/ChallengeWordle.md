@@ -1,14 +1,5 @@
-# AP Computer Science A: Game Challenge Problems
 
-This challenge is an open-ended project. Unlike previous assignments, you won't
-be given method signatures or a development order — you decide how to structure your
-code. The only requirements are the game rules and the input/output format. Use
-`Scanner` for all input. These do not have an automatic tester. You will have to 
-play the game to test it.
-
----
-
-## Challenge 1: Wordle
+## Wordle
 
 ### The Game
 
