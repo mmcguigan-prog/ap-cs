@@ -14,7 +14,7 @@ public class BankAccount {
         balance = 0.0;
     }
 
-    // Constructor 2: BankAccount(String, double)  (overloaded constructor)
+    // Constructor 2: BankAccount(String, double) (overloaded constructor)
     public BankAccount(String name, double startBalance) {
         owner = name;
         balance = startBalance;
@@ -35,4 +35,8 @@ public class BankAccount {
     public String getOwner() {
         return owner;
     }
+
+    // public String toString() {
+    // return "Owner: " + this.owner + ", Balance: " + this.balance;
+    // }
 }

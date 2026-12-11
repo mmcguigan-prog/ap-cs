@@ -1,8 +1,6 @@
 # Using Objects
 
-**Unit 1, Lesson 5** | Topics 1.12, 1.13, 1.14 | Demos: `ObjectsDemo`, `LibraryObjects` (uses `BankAccount`)
-
-**Rule for today:** Predict on paper first, then run the code to check. If you were wrong, write down *why*.
+**Unit 1, Lesson 5** | Topics 1.12, 1.13, 1.14 | Demos: `ObjectsDemo`, `StringObjects` (uses `BankAccount`)
 
 You wrote classes in Processing. In Java, **writing** classes comes in Unit 3. Today is about **using** classes someone else wrote, the way the AP exam gives you a class and asks you to use it. Make two new files and paste in these classes. Don't change them.
 
@@ -75,20 +73,6 @@ public class Die {
 
 ---
 
-## Warm-Up: Mark It Up (1.12, 1.13)
-
-Copy each statement onto paper. **Circle** the `=` and the word `new`. **Underline** the variable's type and the constructor. **Draw a box** around the arguments.
-
-```java
-BankAccount savings = new BankAccount("Ana", 100.0);
-Die d20 = new Die(20);
-Scanner input = new Scanner(System.in);
-```
-
-1. In your own words, what's the difference between a **class** and an **object**? Use `Die` and `d20` in your answer.
-2. List the **constructor signatures** for `BankAccount` and for `Die`.
-3. For `BankAccount`, name one **attribute** (data it stores) and one **behavior** (something it can do).
-
 ## Level 1: Which Constructor? (1.13)
 
 For each line, write which constructor is called. If it doesn't compile, explain why.
@@ -122,7 +106,6 @@ System.out.println(a.getOwner() + " " + b.getOwner());
 ```
 
 - `a` and `c` have the same owner and the same balance. Why is `a == c` false?
-- Draw a picture: boxes for the variables, and arrows pointing to the objects. Show where each arrow points at the end.
 
 **What happens?** Predict each, then try it.
 ```java
@@ -156,7 +139,7 @@ public static void replace(BankAccount account) {
 ```
 
 1. Predict both lines of output.
-2. Last class, a method that changed its `int` parameter didn't change the caller's variable. `bonus` **does** change the caller's account. What's different? (Hint: what does the parameter get a copy of?)
+2. `bonus` **does** changes the caller's account. Why?
 3. Why doesn't `replace` change `acct`?
 
 ## Level 4: Write It With Die (1.13, 1.14)
@@ -187,5 +170,5 @@ System.out.println(home.equals(school));
 System.out.println(home == school);
 ```
 
-- Printing `school` shows something readable, but printing a `BankAccount` didn't. Why? (Hint: which class writes its own `toString`?)
+- Printing `school` shows something readable, but printing a `BankAccount` didn't. Why? 
 - `home.equals(school)` and `home == school` give different answers. What does each one check?
