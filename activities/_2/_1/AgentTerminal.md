@@ -4,7 +4,7 @@
 
 **References:** Java Quick Reference (Math, String, Scanner)
 
-You've been recruited. Your job today is to build the terminal that field agents log in to. It reads their info, decodes a secret message, finds the nearest safehouse, buys gear and rolls for the mission. It's one program that takes the whole period, and it uses everything from Unit 1.
+Your job today is to build the terminal that field agents log in to. It reads their info, decodes a secret message, finds the nearest safehouse, buys gear and rolls for the mission.
 
 **Rule for today:** Build it one piece at a time. After each piece, run it and check it against the examples before you move on.
 
@@ -175,9 +175,3 @@ Answer these in a comment at the top of `AgentTerminal.java`:
 3. Why does `buy` change the `BankAccount` in `main`, even though Java uses call by value?
 4. `decode("ABC", 27)` gives the same answer as `decode("ABC", 1)`. Why?
 5. What happens if someone types `Cher` as their full name? Whose fault is it: the method's or the caller's?
-
-## If You Finish Early
-
-- Write `public static String encode(String message, int shift)` as **one line** that calls `decode`. Check that `decode(encode(m, s), s)` gives back `m`.
-- Add a 4th safehouse that the agent types in.
-- Let the agent retry a failed mission once, but it costs $50 from the budget, and only if they can afford it.
